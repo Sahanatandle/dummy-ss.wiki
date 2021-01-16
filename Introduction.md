@@ -1,1 +1,1 @@
-Welcome to the dummy-ss wiki!
+Welcome to dummy ss
