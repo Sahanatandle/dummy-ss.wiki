@@ -1,1 +1,1 @@
-![robot](https://m.economictimes.com/thumb/msid-76258442,width-1200,height-900,resizemode-4,imgsize-102340/japan-robot-retu.jpg)
+![robot](https://scx2.b-cdn.net/gfx/news/hires/2019/3-robot.jpg)
